@@ -1,0 +1,13 @@
+# Keep this repository code-only.
+*
+!.gitignore
+!README.md
+!cohort.R
+!descriptive.R
+!estimates.R
+!first_day.R
+!run_analysis.R
+!site_screen.R
+!site_screen_extract.sql
+!extract_main.sql
+!extract_background.sql
